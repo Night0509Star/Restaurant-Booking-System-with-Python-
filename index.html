@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoDiner • 50s Neon Japanese Diner</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">NeoDiner</div>
+    <nav class="navbar">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+        <a href="booking.html" class="nav-btn">Book Table</a>   <!-- Changed to /booking -->
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>50s Neon Japanese Diner</h1>
+</section>
+
+<section id="about" class="menu-section">
+    <h2>About NeoDiner</h2>
+    <p>NeoDiner combines the charm of a 1950s American diner with the vibrant neon culture of Tokyo.</p>
+</section>
+
+<section id="menu" class="menu-section">
+    <h2>Our Menu</h2>
+    <div class="menu-buttons">
+        <button class="menu-tab active" data-category="starters">Starters</button>
+        <button class="menu-tab" data-category="mains">Main Courses</button>
+        <button class="menu-tab" data-category="desserts">Desserts</button>
+        <button class="menu-tab" data-category="drinks">Drinks</button>
+    </div>
+
+    <div class="menu-category active" id="starters">
+        <a href="edamame.html" class="menu-item"><span class="name">Edamame</span><span class="price">45 kr</span></a>
+        <a href="varrullar.html" class="menu-item"><span class="name">Spring Rolls</span><span class="price">55 kr</span></a>
+    </div>
+
+    <div class="menu-category" id="mains">
+        <a href="cheeseburger.html" class="menu-item"><span class="name">Cheeseburger & Fries</span><span class="price">120 kr</span></a>
+        <a href="meatloaf.html" class="menu-item"><span class="name">Meatloaf</span><span class="price">130 kr</span></a>
+        <a href="friedchicken.html" class="menu-item"><span class="name">Fried Chicken</span><span class="price">135 kr</span></a>
+        <a href="tsukemen.html" class="menu-item"><span class="name">Tsukemen Noodles</span><span class="price">110 kr</span></a>
+    </div>
+
+    <div class="menu-category" id="desserts">
+        <a href="milkshake.html" class="menu-item"><span class="name">Milkshake</span><span class="price">65 kr</span></a>
+        <a href="bananasplit.html" class="menu-item"><span class="name">Banana Split</span><span class="price">75 kr</span></a>
+        <a href="kakigori.html" class="menu-item"><span class="name">Kakigori</span><span class="price">60 kr</span></a>
+        <a href="dorayaki.html" class="menu-item"><span class="name">Dorayaki</span><span class="price">55 kr</span></a>
+    </div>
+
+    <div class="menu-category" id="drinks">
+        <div style="margin-top:40px; padding:20px; background:rgba(127,255,212,0.08); border-radius:12px; border-left:5px solid #7fffd4;">
+            <strong>Sugar-Free Options Available!</strong><br>
+            Many of our drinks can be made sugar-free.
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 NeoDiner. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

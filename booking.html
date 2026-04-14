@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Table - NeoDiner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">NeoDiner</div>
+    <nav class="navbar">
+        <a href="index.html" class="nav-btn" style="background:#333; color:#fff;">← Back to Menu</a>
+        <a href="/booking" class="nav-btn">Book Table</a>
+    </nav>
+</header>
+
+<div style="max-width:720px; margin:60px auto; padding:0 20px;">
+    <h1 style="text-align:center; color:#7fffd4;">Book a Table</h1>
+
+    <form method="POST" action="/booking">
+        <input type="text" name="name" placeholder="Your Full Name *" required style="width:100%; padding:14px; margin-bottom:15px;">
+        <input type="email" name="email" placeholder="Email Address *" required style="width:100%; padding:14px; margin-bottom:15px;">
+        <input type="tel" name="phone" placeholder="Phone Number" style="width:100%; padding:14px; margin-bottom:20px;">
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin-bottom:20px;">
+            <input type="date" name="date" required>
+            <select name="time" required>
+                <option value="">Select Time *</option>
+                <option>18:00</option>
+                <option>18:30</option>
+                <option>19:00</option>
+                <option>19:30</option>
+                <option>20:00</option>
+            </select>
+        </div>
+
+        <input type="text" name="table" placeholder="Preferred Table (e.g. Table 5)" required style="width:100%; padding:14px; margin-bottom:20px;">
+
+        <p style="margin:15px 0 10px; color:#7fffd4;">Number of guests</p>
+        <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:15px; margin-bottom:30px;">
+            <div><label>Adults</label><input type="number" name="adults" min="0" value="0" style="width:100%;"></div>
+            <div><label>Youth</label><input type="number" name="youth" min="0" value="0" style="width:100%;"></div>
+            <div><label>Children</label><input type="number" name="children" min="0" value="0" style="width:100%;"></div>
+        </div>
+
+        <textarea name="special_requests" rows="4" placeholder="Special requests (allergies, vegan, birthday etc.)" style="width:100%; padding:15px; margin-bottom:30px;"></textarea>
+
+        <button type="submit" class="nav-btn" style="width:100%; padding:18px;">
+            Confirm Booking
+        </button>
+    </form>
+</div>
+
+</body>
+</html>
